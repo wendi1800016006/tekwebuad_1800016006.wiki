@@ -4,6 +4,7 @@ Simak materi tentang instalasi Angular
 2.
 Buatlah project baru pada lokal komputer Anda. Berikan nama project itu dengan "tekweb_[nim]"
 http://localhost:4200/
+
 3.
 Buatlah file baru dengan nama "halaman-utama.html" yang berisi:
 
