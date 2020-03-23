@@ -19,7 +19,8 @@ Buatlah file baru dengan nama "halaman-utama.html" yang berisi:
 
 4.
 Unggah project yang sudah Anda buat ke repositori github yang pekan sebelumnya sudah Anda buat.
-
+-![1](https://user-images.githubusercontent.com/62324550/77321684-1de5ec80-6d45-11ea-86fe-8075ec086bc9.PNG)
+-
 5.
 Buat juga langkah-langkah pengerjaan dan tulis pada halaman WIKI dengan judul halaman: "Instalasi Angular"
 http://localhost:4200/
